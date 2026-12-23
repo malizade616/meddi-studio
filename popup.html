@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Meddi studio</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fbfaf7; --fg: #1d2523; --muted: #5f6b67; --line: #dcdfd9; --accent: #14705f; --err: #a8321f; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1b201f; --fg: #eceeea; --muted: #a0aba7; --line: #38403d; --accent: #23806d; --err: #ff9a85; } }
+  * { box-sizing: border-box; }
+  body { width: 320px; margin: 0; padding: 16px; background: var(--bg); color: var(--fg); font: 14px/1.5 system-ui, sans-serif; }
+  h1 { font-size: 18px; margin: 0 0 12px; }
+  button { width: 100%; margin-top: 12px; padding: 11px; border: 0; border-radius: 9px; background: var(--accent); color: #fff; font: inherit; font-weight: 650; cursor: pointer; }
+  button.on { background: transparent; color: var(--err); box-shadow: inset 0 0 0 1.5px var(--err); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  #status { min-height: 40px; margin: 8px 0 6px; color: var(--muted); font-size: 13px; }
+  #status.err { color: var(--err); }
+  label { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 42px; }
+  label + label { border-top: 1px solid var(--line); }
+  select { font: inherit; width: 165px; padding: 4px; }
+  input { accent-color: var(--accent); }
+  input[type=range] { width: 165px; }
+  input[type=checkbox] { width: 17px; height: 17px; }
+</style>
+<h1>Meddi studio</h1>
+<label>Translate to <select id="target"></select></label>
+<label>Voice <select id="voice"></select></label>
+<button id="toggle">Start translating</button>
+<div id="status" role="status"></div>
+<label>Video language <select id="source"></select></label>
+<label>Method
+  <select id="mode"><option value="auto">Captions, then sound</option><option value="live">Sound only</option></select></label>
+<label>Original volume <input id="duck" type="range" min="0" max="60" step="5"></label>
+<label>Show subtitles <input id="subtitles" type="checkbox"></label>
+<script type="module" src="popup.js"></script>
+</html>

@@ -1,0 +1,14 @@
+MEDDI STUDIO - HOW TO INSTALL (Google Chrome on a computer)
+
+1. Unzip the file and move the "meddi-studio" folder somewhere it can stay.
+2. Open Chrome and go to:  chrome://extensions
+3. Turn on "Developer mode" (top right).
+4. Click "Load unpacked" and choose the "meddi-studio" folder.
+5. Click the puzzle icon next to the address bar and pin Meddi studio.
+
+TO USE IT
+Open a video, click the Meddi studio icon, choose a language,
+and press "Start translating".
+
+The first time, it downloads the voice (about 60 MB) and, for videos
+without captions, speech recognition (about 400 MB). This happens once.
